@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>dBaControl 技术支持 | Technical Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #141618;
+      --card: #1b1f23;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #eceae4;
+      --muted: #a3a9ae;
+      --accent: #d8bb85;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: calc(24px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+    h1 { margin: 0; font-size: 24px; font-weight: 600; }
+    .subtitle { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 8px; font-size: 16px; color: var(--accent); }
+    p, li { margin: 0; color: var(--muted); font-size: 14px; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li + li { margin-top: 8px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>dBaControl 技术支持 / Support</h1>
+        <p class="subtitle">专业音频 DSP 设备控制应用 · Professional DSP Audio Control</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2>联系技术支持 / Contact Support</h2>
+      <p>如您在使用 dBaControl 连接或控制数字调音台、有源 DSP 音箱过程中遇到任何问题，欢迎随时通过邮件联系我们，我们将在 1–2 个工作日内回复：</p>
+      <ul>
+        <li>支持邮箱 / Email：<a href="mailto:i68888@163.com">i68888@163.com</a></li>
+        <li>隐私政策 / Privacy Policy：<a href="./privacy-policy.html">查看隐私政策 (View Privacy Policy)</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>常见问题解答 / FAQ</h2>
+      <ul>
+        <li><strong>Q1：无法搜索到附近的音箱或调音台设备？</strong><br />请确认音箱电源已开启且面板蓝牙指示灯处于待连接闪烁状态，手机距离设备保持在 3 米以内，并在 iPhone「设置 &gt; dBaControl」中确认已允许访问「蓝牙」权限。</li>
+        <li><strong>Q2：没有实体音箱硬件时如何体验软件功能？</strong><br />打开应用底部「设置 (Settings)」→ 点击「演示模式 (Demo mode)」→ 选择任意设备型号（如 PRX ONE、CQ503、ART915、190PLUS 或 CQ290），即可免硬件完整体验全部通道推子、参量均衡器（EQ）、动态处理与效果器（FX）控制。</li>
+        <li><strong>Q3：如何同时管理多台现场扩声音箱？</strong><br />在「设备」页面或调音工作区顶部切换栏点击「＋」，即可扫描并同时连接多台物理设备，点击顶栏设备胶囊即可快速切换当前受控音箱。</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
